@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 3 |
+| 3 | 4 |
 
 ---
 
@@ -14,6 +14,7 @@
 
 - [brute force](#brute-force) (1)
 - [math](#math) (1)
+- [sortings](#sortings) (1)
 - [strings](#strings) (1)
 
 ---
@@ -29,6 +30,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Java 21](https://github.com/kartik-21-chaudhary/CF_SOL/blob/HEAD/4/A%20-%20Watermelon/solution.java) |
+
+### sortings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 599C | [Day at the Beach](https://codeforces.com/contest/599/problem/C) | 1600 | [Java 21](https://github.com/kartik-21-chaudhary/CF_SOL/blob/HEAD/599/C%20-%20Day%20at%20the%20Beach/solution.java) |
 
 ### strings
 
